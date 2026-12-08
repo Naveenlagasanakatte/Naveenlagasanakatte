@@ -247,3 +247,13 @@ No verified achievements are listed in this README yet.
 ### ⚡ Always Learning • Always Building • Always Improving ⚡
 
 </div>
+## 🤝 Let's Connect & Collaborate!
+
+I'm always excited to connect with developers, learn new technologies, and collaborate on interesting projects.
+
+- 💬 Interested in Python, FastAPI, Backend Development, and Open Source.
+- 🤝 Open to collaborating on beginner-friendly projects.
+- 🌱 Always learning and improving my development skills.
+- 🚀 Let's build something meaningful together!
+
+**Feel free to explore my repositories, share feedback, and connect with me!**
