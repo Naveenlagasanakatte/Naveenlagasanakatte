@@ -235,7 +235,7 @@ No verified achievements are listed in this README yet.
 
 <p align="center">
   <a href="mailto:naveenlagasanakatte@gmail.com"><img src="https://img.shields.io/badge/Gmail-naveenlagasanakatte%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Naveen L" /></a>
-  <a href="https://github.com/Naveenlagasanakatte"><img src="https://img.shields.io/badge/GitHub-Naveen%20L-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Naveen L's GitHub profile" /></a>
+  <a href="https://github.com/Naveenlagasanakatte"><img src="https://img.shields.io/badge/GitHub-Naveenlagasanakatte-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Naveenlagasanakatte's GitHub profile" /></a>
 </p>
 
 ---
